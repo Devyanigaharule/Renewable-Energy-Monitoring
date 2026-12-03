@@ -1,0 +1,547 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Based Renewable Energy Monitoring and Optimization System for Smart Microgrids</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">⚡</div>
+            <div>
+                <h2>MICROGRID</h2>
+                <span>ENERGY CONTROL SYSTEM</span>
+            </div>
+        </div>
+
+        <div class="nav-heading">WORKSPACE</div>
+
+        <nav>
+            <a href="#overview" class="active"><span>▦</span> Overview</a>
+            <a href="#operations"><span>◉</span> Operations</a>
+            <a href="#monitoring"><span>⌁</span> Live Monitoring</a>
+            <a href="#energy"><span>ϟ</span> Energy Management</a>
+            <a href="#analytics"><span>▥</span> Analytics</a>
+            <a href="#devices"><span>▣</span> Devices & Sensors</a>
+            <a href="#alerts"><span>⚠</span> Events & Alerts</a>
+        </nav>
+<div class="sidebar-bottom">
+    <div class="side-status"></div>
+    <div>
+        <strong>Microgrid Monitoring</strong>
+        <p>Device status: Not verified</p>
+    </div>
+</div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div>
+                <div class="breadcrumb">ENERGY MANAGEMENT / DASHBOARD</div>
+                <h1>Renewable Energy Monitoring</h1>
+                <p>AI-Based Renewable Energy Monitoring and Optimization System for Smart Microgrids</p>
+            </div>
+
+            <div class="top-actions">
+                <div class="system-chip">
+                    <span class="yellow-dot"></span>
+                    DEMO / DEVELOPMENT
+                </div>
+                <div class="user-avatar">DG</div>
+            </div>
+
+        </header>
+
+
+        <!-- OPERATIONS -->
+        <section id="operations">
+
+            <div class="section-title">
+                <div>
+                    <h2>System Operations</h2>
+                    <p>Device connectivity and operational health</p>
+                </div>
+                <span class="section-tag">HARDWARE STATUS</span>
+            </div>
+
+            <div class="operations-grid">
+
+                <div class="operation-card">
+                    <div class="operation-top">
+                        <span>ESP32 Controller</span>
+                        <span class="operation-icon">⚡</span>
+                    </div>
+                    <h3>Not Connected</h3>
+                    <p>Primary microcontroller</p>
+                    <div class="status-line offline">
+                        <span></span> Waiting for device connection
+                    </div>
+                </div>
+
+                <div class="operation-card">
+                    <div class="operation-top">
+                        <span>Wi-Fi Communication</span>
+                        <span class="operation-icon">⌁</span>
+                    </div>
+                    <h3>Not Verified</h3>
+                    <p>Wireless communication</p>
+                    <div class="status-line pending">
+                        <span></span> Awaiting verification
+                    </div>
+                </div>
+
+                <div class="operation-card">
+                    <div class="operation-top">
+                        <span>Sensor Network</span>
+                        <span class="operation-icon">▣</span>
+                    </div>
+                    <h3>Integration Pending</h3>
+                    <p>Environmental sensors</p>
+                    <div class="status-line pending">
+                        <span></span> Awaiting sensor data
+                    </div>
+                </div>
+
+                <div class="operation-card">
+                    <div class="operation-top">
+                        <span>Data Communication</span>
+                        <span class="operation-icon">⇄</span>
+                    </div>
+                    <h3>Not Available</h3>
+                    <p>Dashboard data pipeline</p>
+                    <div class="status-line offline">
+                        <span></span> No live data received
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- OVERVIEW -->
+        <section id="overview">
+
+            <div class="section-title">
+                <div>
+                    <h2>Energy Overview</h2>
+                    <p>Key microgrid performance indicators</p>
+                </div>
+                <span class="section-tag">ILLUSTRATIVE DATA</span>
+            </div>
+
+            <div class="metrics-grid">
+
+                <div class="metric-card">
+                    <div class="metric-label">
+                        <span>Energy Generated</span>
+                        <span class="metric-icon green">ϟ</span>
+                    </div>
+                    <h3>12.8 <small>kW</small></h3>
+                    <p>Illustrative value</p>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-label">
+                        <span>Energy Consumed</span>
+                        <span class="metric-icon blue">⌁</span>
+                    </div>
+                    <h3>8.4 <small>kW</small></h3>
+                    <p>Illustrative value</p>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-label">
+                        <span>Battery Charge</span>
+                        <span class="metric-icon yellow">▰</span>
+                    </div>
+                    <h3>78 <small>%</small></h3>
+                    <div class="progress"><div style="width:78%"></div></div>
+                    <p>Illustrative value</p>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-label">
+                        <span>Grid Status</span>
+                        <span class="metric-icon purple">⌘</span>
+                    </div>
+                    <h3 class="green-text">Demo Connected</h3>
+                    <p>Illustrative status only</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LIVE MONITORING -->
+        <section id="monitoring">
+
+            <div class="section-title">
+                <div>
+                    <h2>Environmental Monitoring</h2>
+                    <p>Environmental measurements from connected sensors</p>
+                </div>
+                <span class="section-tag">LIVE DATA PENDING</span>
+            </div>
+
+            <div class="sensor-grid">
+
+                <div class="sensor-card">
+                    <div class="sensor-header">
+                        <span>Temperature</span>
+                        <span>🌡</span>
+                    </div>
+                    <h3>-- <small>°C</small></h3>
+                    <p>DHT22 Sensor</p>
+                    <div class="sensor-status">Awaiting data</div>
+                </div>
+
+                <div class="sensor-card">
+                    <div class="sensor-header">
+                        <span>Humidity</span>
+                        <span>💧</span>
+                    </div>
+                    <h3>-- <small>%</small></h3>
+                    <p>DHT22 Sensor</p>
+                    <div class="sensor-status">Awaiting data</div>
+                </div>
+
+                <div class="sensor-card">
+                    <div class="sensor-header">
+                        <span>Light Intensity</span>
+                        <span>☀</span>
+                    </div>
+                    <h3>-- <small>lux</small></h3>
+                    <p>BH1750 Sensor</p>
+                    <div class="sensor-status planned">Planned integration</div>
+                </div>
+
+                <div class="sensor-card">
+                    <div class="sensor-header">
+                        <span>Electrical Power</span>
+                        <span>ϟ</span>
+                    </div>
+                    <h3>-- <small>W</small></h3>
+                    <p>Electrical Measurement</p>
+                    <div class="sensor-status planned">Planned integration</div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ENERGY MANAGEMENT -->
+        <section id="energy" class="energy-layout">
+
+            <div class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Renewable Energy Sources</h2>
+                        <p>Illustrative energy contribution</p>
+                    </div>
+                    <span class="section-tag">DEMO</span>
+                </div>
+
+                <div class="source-row">
+                    <div class="source-name">
+                        <span>☀ Solar Energy</span>
+                        <strong>65%</strong>
+                    </div>
+                    <div class="source-track"><div class="solar-fill"></div></div>
+                </div>
+
+                <div class="source-row">
+                    <div class="source-name">
+                        <span>◉ Wind Energy</span>
+                        <strong>25%</strong>
+                    </div>
+                    <div class="source-track"><div class="wind-fill"></div></div>
+                </div>
+
+                <div class="source-row">
+                    <div class="source-name">
+                        <span>⌘ Grid Energy</span>
+                        <strong>10%</strong>
+                    </div>
+                    <div class="source-track"><div class="grid-fill"></div></div>
+                </div>
+
+                <p class="chart-note">These percentages are illustrative and are not actual measurements.</p>
+            </div>
+
+
+            <div class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Energy Balance</h2>
+                        <p>Illustrative generation and demand</p>
+                    </div>
+                </div>
+
+                <div class="balance-item">
+                    <span>Generated Power</span>
+                    <strong class="green-text">12.8 kW</strong>
+                </div>
+
+                <div class="balance-item">
+                    <span>Consumed Power</span>
+                    <strong class="blue-text">8.4 kW</strong>
+                </div>
+
+                <div class="balance-item">
+                    <span>Difference</span>
+                    <strong>4.4 kW</strong>
+                </div>
+
+                <div class="balance-message">
+                    <span>ⓘ</span>
+                    Illustrative values only. No actual power measurement is connected.
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ANALYTICS -->
+        <section id="analytics">
+
+            <div class="section-title">
+                <div>
+                    <h2>Performance Analytics</h2>
+                    <p>Weekly energy generation and consumption comparison</p>
+                </div>
+                <span class="section-tag">DEMO DATA</span>
+            </div>
+
+            <div class="panel analytics-panel">
+
+                <div class="chart-legend">
+                    <span><i class="legend-solar"></i> Generated</span>
+                    <span><i class="legend-consumed"></i> Consumed</span>
+                </div>
+
+                <div class="chart">
+
+                    <div class="y-axis">
+                        <span>20</span>
+                        <span>15</span>
+                        <span>10</span>
+                        <span>5</span>
+                        <span>0</span>
+                    </div>
+
+                    <div class="chart-main">
+
+                        <div class="grid-lines">
+                            <i></i><i></i><i></i><i></i><i></i>
+                        </div>
+
+                        <div class="chart-bars">
+
+                            <div class="day">
+                                <div class="bar-pair">
+                                    <i class="generated" style="height:65%"></i>
+                                    <i class="consumed" style="height:40%"></i>
+                                </div>
+                                <span>Mon</span>
+                            </div>
+
+                            <div class="day">
+                                <div class="bar-pair">
+                                    <i class="generated" style="height:80%"></i>
+                                    <i class="consumed" style="height:55%"></i>
+                                </div>
+                                <span>Tue</span>
+                            </div>
+
+                            <div class="day">
+                                <div class="bar-pair">
+                                    <i class="generated" style="height:70%"></i>
+                                    <i class="consumed" style="height:45%"></i>
+                                </div>
+                                <span>Wed</span>
+                            </div>
+
+                            <div class="day">
+                                <div class="bar-pair">
+                                    <i class="generated" style="height:90%"></i>
+                                    <i class="consumed" style="height:60%"></i>
+                                </div>
+                                <span>Thu</span>
+                            </div>
+
+                            <div class="day">
+                                <div class="bar-pair">
+                                    <i class="generated" style="height:75%"></i>
+                                    <i class="consumed" style="height:50%"></i>
+                                </div>
+                                <span>Fri</span>
+                            </div>
+
+                            <div class="day">
+                                <div class="bar-pair">
+                                    <i class="generated" style="height:95%"></i>
+                                    <i class="consumed" style="height:65%"></i>
+                                </div>
+                                <span>Sat</span>
+                            </div>
+
+                            <div class="day">
+                                <div class="bar-pair">
+                                    <i class="generated" style="height:85%"></i>
+                                    <i class="consumed" style="height:55%"></i>
+                                </div>
+                                <span>Sun</span>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="chart-note">Illustrative weekly values, not actual recorded energy data.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- DEVICES -->
+        <section id="devices">
+
+            <div class="section-title">
+                <div>
+                    <h2>Device & Sensor Registry</h2>
+                    <p>Hardware integration and device status</p>
+                </div>
+            </div>
+
+            <div class="panel table-panel">
+
+                <div class="table-scroll">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Device</th>
+                                <th>Measured Parameter</th>
+                                <th>Interface</th>
+                                <th>Current Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>ESP32</td>
+                                <td>Controller / Wi-Fi</td>
+                                <td>Wireless</td>
+                                <td><span class="table-offline">Not verified</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>DHT22</td>
+                                <td>Temperature</td>
+                                <td>Digital GPIO</td>
+                                <td><span class="table-pending">Awaiting data</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>DHT22</td>
+                                <td>Humidity</td>
+                                <td>Digital GPIO</td>
+                                <td><span class="table-pending">Awaiting data</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>BH1750</td>
+                                <td>Light Intensity</td>
+                                <td>I2C</td>
+                                <td><span class="table-planned">Planned</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Electrical Sensor</td>
+                                <td>Voltage / Current</td>
+                                <td>To be configured</td>
+                                <td><span class="table-planned">Planned</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ALERTS -->
+        <section id="alerts">
+
+            <div class="section-title">
+                <div>
+                    <h2>Events & Notifications</h2>
+                    <p>System messages and development notifications</p>
+                </div>
+            </div>
+
+            <div class="panel alerts-panel">
+
+                <div class="alert-row">
+                    <div class="alert-icon warning">!</div>
+                    <div class="alert-text">
+                        <strong>Live sensor data unavailable</strong>
+                        <p>Dashboard is waiting for environmental readings from the ESP32.</p>
+                    </div>
+                    <span class="alert-category">Information</span>
+                </div>
+
+                <div class="alert-row">
+                    <div class="alert-icon info">i</div>
+                    <div class="alert-text">
+                        <strong>Electrical measurement integration pending</strong>
+                        <p>Voltage, current and power monitoring are planned for a later stage.</p>
+                    </div>
+                    <span class="alert-category">Development</span>
+                </div>
+
+                <div class="alert-row">
+                    <div class="alert-icon success">✓</div>
+                    <div class="alert-text">
+                        <strong>Dashboard interface available</strong>
+                        <p>Monitoring interface is ready for hardware data integration.</p>
+                    </div>
+                    <span class="alert-category">Interface</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            <span>AI-Based Renewable Energy Monitoring and Optimization System for Smart Microgrids</span>
+            <span>Microgrid Prototype | Development Interface</span>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>
